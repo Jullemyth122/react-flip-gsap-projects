@@ -1,0 +1,26 @@
+.opening-component {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .sliding-pump {
+        width: 300px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .swiping-pump {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            img {
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+            }
+        }
+    }
+}

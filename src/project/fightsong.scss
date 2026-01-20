@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300&family=Krona+One&family=Michroma&family=Playfair+Display:ital@0;1&family=Ruslan+Display&display=swap');
+
+body {
+    background: #0F0F0F;
+
+    font-family: 'Ruslan Display';
+}
+
+* {
+    color: #D00000;
+}
+
+.main-component {
+    width: 100%;
+    height: 100%;
+
+    .intro-open {
+        top:0;
+        left: 0;
+        position: absolute;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        // background: orange;
+    }
+
+    .container-opening {
+        width: 80vw;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+        position: relative;
+        --opening-dash:0%;
+
+        h1 {
+            opacity: 1;
+            font-size: 5rem;
+        }
+
+        h1.original {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .overlay-text {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            width: 100%;
+        }
+
+        span {
+            margin: 0;
+            padding: 0;
+        }
+
+        .p-word {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            position: relative;
+            // transform: translateY(0%);
+            // display: inline-block;
+        }
+        .d-word {
+            margin: 0;
+            padding: 0;
+            display: inline-block;
+        }
+
+        h1.overlaying-text {
+            // background: gray;
+            position: absolute;
+            opacity: 0;
+            height: 100%;
+            // width: 100%;
+            background: url('../../public/anime/tobi-otogiri-eve.gif') 50% 50% / cover no-repeat;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            width: var(--opening-dash);
+            height: 1.5px;
+            background: #D00000;
+        }
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: var(--opening-dash);
+            height: 1.5px;
+            background: #D00000;
+        }
+
+
+        .auth-lyr {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            .line {
+                --line-width:0px;
+                width: var(--line-width);
+                height: 1px;
+                background: #D00000;
+            }
+            h4 {
+                font-size: 18px;
+                opacity: 0;
+                filter: blur(10px);
+            }
+        }
+    } 
+
+    .small-intro-open {
+        z-index: 100;
+        position: absolute;
+        width: 170px;
+        height: 100px;
+        // background: orange;
+        top: 5%;
+        left: 2.5%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        .container-opening {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 30px;
+            position: relative;
+            h1 {
+                text-align: left;
+                font-size: 18px;
+            }
+            .line {
+                width: 30px;
+                height: 1px;
+                background: #D00000;
+            }
+            h4 {
+                opacity: 1;
+                filter: blur(0px);
+                font-size: 13px;
+            }
+
+        }
+    }
+
+
+    .hamburger {
+        z-index: 10000;
+        position: absolute;
+        right: 2.5%;
+        top: 2.5%;
+        cursor: pointer;
+
+        svg {
+        }
+    }
+
+    main {
+        width:100%;
+        min-height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        position: relative;
+
+        .playzone {
+            position: absolute;
+            bottom: 2.5%;
+            width: 100%;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .line {
+                width: 50%;
+                height: 1px;
+                background: #D00000;
+            }
+
+            .lb-dia {
+                width: 65px;
+                height: 65px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: relative;
+                // padding: 5px;
+                &::after {
+                    position: absolute;
+                    content: '';
+                    width: 100%;
+                    height: 100%;
+                    background: #0F0F0F;
+                    border: 1px solid #D00000;
+                    transform: rotate(45deg);
+                }
+                .db {
+                    width: 100%;
+                    height: 100%;
+                    position: absolute;
+                }
+                .play {
+                    z-index: 2;
+                    width: 20px;
+                    height: 20px;
+                    cursor: pointer;
+                }
+            }
+        }
+
+        .grid {
+            align-self: center;
+            justify-self: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 95%;
+            height: 70vh;
+            // background-color: orange;
+            &.otogiri {
+            // clip-path: circle(50% at 50% 50%);
+                .box {
+                    // clip-path: circle(50% at 50% 50%);
+                    background-image: url(../../public/anime/TOBI.png);
+                    background-position: center 10%;
+                }
+            }
+        }
+        .box {
+            // clip-path: circle(50% at 50% 50%);
+            --mix-blend-design:normal;
+            filter: grayscale(100%);
+            // background: orange;
+            mix-blend-mode:var(--mix-blend-design);
+            opacity: 0;
+            scale: 1;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+        }
+    }
+
+}

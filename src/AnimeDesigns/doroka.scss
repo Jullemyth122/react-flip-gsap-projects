@@ -1,0 +1,35 @@
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    .container { 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .img-mid {
+            width: 30vw;
+            height: 50vh;
+            position: relative;
+            img {
+                position: absolute;
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+                top: 0;
+                left: 0;
+                display: none;
+            }
+            .img-shader {
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+
+
+}
